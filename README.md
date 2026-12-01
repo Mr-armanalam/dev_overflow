@@ -114,10 +114,4 @@ evals/                Golden set for answer-draft evals
 public/               Static assets (icons, Open Graph images)
 ```
 
-## AI setup
 
-The AI features work once `MONGODB_URL` and `GEMINI_API_KEY` are set; Upstash is optional. Details live in the docs:
-
-- [docs/rag-setup.md](docs/rag-setup.md) — create the Atlas vector index, run the backfill, smoke-test RAG citations
-- [docs/upstash-setup.md](docs/upstash-setup.md) — create a free Upstash Redis database for the AI cache and rate limits
-- [docs/evals.md](docs/evals.md) — run and extend the answer-draft quality gate
